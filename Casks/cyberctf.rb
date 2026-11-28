@@ -3,8 +3,8 @@
 # workflow fills in the version and the DMG's checksum and replaces the tap's copy, so edit it
 # there, not in the tap.
 cask "cyberctf" do
-  version "1.9.0"
-  sha256 "3afc10bedb6ab88abcb98ff8ea3c24a4b55b52ac959ea8d7a44546d0d6c61802"
+  version "2.0.0"
+  sha256 "fa206f89a21ba86bdd14ad643a0e337f1639a425f3dcdd39de0d834046beb1b3"
 
   url "https://github.com/Cyber-Courses/Cyber-CTF-Launcher/releases/download/v#{version}/Cyber.CTF_#{version}_universal.dmg"
   name "Cyber CTF"
@@ -17,6 +17,8 @@ cask "cyberctf" do
   # updater, which a Homebrew install doesn't use.
 
   app "Cyber CTF.app"
+  # The command line, inside the bundle beside the app's executable.
+  binary "#{appdir}/Cyber CTF.app/Contents/MacOS/cyberctf"
 
   # Not removed by zap: the login keychain's items of service "org.cyberctf.desktop" (the
   # sign-in session, and a password per saved server or cloud account; delete them in Keychain
