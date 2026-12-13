@@ -3,8 +3,8 @@
 # workflow fills in the version and the DMG's checksum and replaces the tap's copy, so edit it
 # there, not in the tap.
 cask "cyberctf" do
-  version "2.0.1"
-  sha256 "3bd997c157628f581b50910bd9324a81c8012fdce72456396efe2ef28d71e118"
+  version "2.1.0"
+  sha256 "2e58c8034a6951cc0a7c93e4e2711270f1806faab5bc9f63b57be27d7d32c1ab"
 
   url "https://github.com/Cyber-Courses/Cyber-CTF-Launcher/releases/download/v#{version}/Cyber.CTF_#{version}_universal.dmg"
   name "Cyber CTF"
